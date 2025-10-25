@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Funny Yes No Buttons</title>
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background-color: pink;
+      font-family: 'Poppins', sans-serif;
+    }
+     img{
+        align-items: center;
+        justify-content: center;
+     }
+    h1 {
+      margin-bottom: 30px;
+      transition:  0.5s ease;
+    }
+ a{
+    text-decoration: none;
+    font: 16px white;
+ }
+    .buttons {
+      position: relative;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 16px;
+      border: 1px solid blue;
+      border-radius: 19px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #yes {
+      background-color: #4CAF50;
+      color: white;
+      margin-right: 20px;
+    }
+
+    #no {
+      background-color: #f44336;
+      color: white;
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+    <img src="Guess Yes Or No GIF by Pudgy Penguins.gif" alt="" id="guess">
+  <h1 id="question">Do you Love me? 😏</h1>
+
+  <div class="buttons">
+    <button id="yes">Yes</button>
+    <button id="no"><a href="page1.html">No</a></button>
+  </div>
+
+  <script>
+    const yesBtn = document.getElementById('yes');
+    const question = document.getElementById('question');
+    const gif = document.getElementById("guess")
+    yesBtn.addEventListener('click', () => {
+      question.textContent = "Love you too! ❤️";
+      question.style.color = "red";
+      gif.src ="Miss You Love GIF by Pudgy Penguins.gif"
+    });
+  </script>
+</body>
+</html>
